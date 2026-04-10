@@ -11,7 +11,7 @@ export async function POST(req: Request) {
             return NextResponse.json({ error: 'Missing parameters' }, { status: 400 });
         }
 
-        const testResult = calculateTest(Number(grade), format, Number(duration), Number(mixRatio));
+        const testResult = calculateTest(Number(grade), format, Number(duration) as 15 | 60 | 90, Number(mixRatio));
 
         return NextResponse.json(testResult, { status: 200 });
     } catch (error: any) {
