@@ -1,0 +1,327 @@
+[
+    {
+        "id": "c1",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "easy",
+        "content": "What color is the sky?",
+        "options": [
+            "Green",
+            "Blue",
+            "Red",
+            "Yellow"
+        ],
+        "correctAnswer": "Blue"
+    },
+    {
+        "id": "c2",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "easy",
+        "content": "Which animal says 'Meow'?",
+        "options": [
+            "Dog",
+            "Cat",
+            "Cow",
+            "Bird"
+        ],
+        "correctAnswer": "Cat"
+    },
+    {
+        "id": "c3",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "medium",
+        "content": "I ___ a student.",
+        "options": [
+            "is",
+            "am",
+            "are",
+            "be"
+        ],
+        "correctAnswer": "am"
+    },
+    {
+        "id": "c4",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "medium",
+        "content": "She likes to ___ apples.",
+        "options": [
+            "eat",
+            "drink",
+            "sleep",
+            "sing"
+        ],
+        "correctAnswer": "eat"
+    },
+    {
+        "id": "c5",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "hard",
+        "content": "Where ___ you yesterday?",
+        "options": [
+            "was",
+            "were",
+            "are",
+            "is"
+        ],
+        "correctAnswer": "were"
+    },
+    {
+        "id": "c6",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "hard",
+        "content": "They ___ playing football now.",
+        "options": [
+            "is",
+            "are",
+            "do",
+            "does"
+        ],
+        "correctAnswer": "are"
+    },
+    {
+        "id": "c7",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "easy",
+        "content": "Opposite of 'Hot' is:",
+        "options": [
+            "Cold",
+            "Warm",
+            "Big",
+            "Fast"
+        ],
+        "correctAnswer": "Cold"
+    },
+    {
+        "id": "c8",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "medium",
+        "content": "How many days are in a week?",
+        "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+        ],
+        "correctAnswer": "7"
+    },
+    {
+        "id": "c9",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "medium",
+        "content": "He ___ up at 6 AM every day.",
+        "options": [
+            "wake",
+            "wakes",
+            "waking",
+            "woke"
+        ],
+        "correctAnswer": "wakes"
+    },
+    {
+        "id": "c10",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "hard",
+        "content": "This is the ___ book I have ever read.",
+        "options": [
+            "good",
+            "better",
+            "best",
+            "most good"
+        ],
+        "correctAnswer": "best"
+    },
+    {
+        "id": "c11",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "easy",
+        "content": "We use eyes to ___.",
+        "options": [
+            "hear",
+            "see",
+            "smell",
+            "taste"
+        ],
+        "correctAnswer": "see"
+    },
+    {
+        "id": "c12",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "medium",
+        "content": "Can you pass me ___ sugar?",
+        "options": [
+            "a",
+            "an",
+            "some",
+            "any"
+        ],
+        "correctAnswer": "some"
+    },
+    {
+        "id": "c13",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "hard",
+        "content": "___ you finished your homework yet?",
+        "options": [
+            "Do",
+            "Did",
+            "Have",
+            "Has"
+        ],
+        "correctAnswer": "Have"
+    },
+    {
+        "id": "c14",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "medium",
+        "content": "I usually go to school ___ bus.",
+        "options": [
+            "in",
+            "on",
+            "by",
+            "with"
+        ],
+        "correctAnswer": "by"
+    },
+    {
+        "id": "c15",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "easy",
+        "content": "Which is a fruit?",
+        "options": [
+            "Potato",
+            "Carrot",
+            "Banana",
+            "Onion"
+        ],
+        "correctAnswer": "Banana"
+    },
+    {
+        "id": "c16",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "medium",
+        "content": "They don't have ___ money left.",
+        "options": [
+            "some",
+            "any",
+            "many",
+            "a few"
+        ],
+        "correctAnswer": "any"
+    },
+    {
+        "id": "c17",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "hard",
+        "content": "If it rains, we ___ at home.",
+        "options": [
+            "will stay",
+            "stayed",
+            "would stay",
+            "staying"
+        ],
+        "correctAnswer": "will stay"
+    },
+    {
+        "id": "c18",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "easy",
+        "content": "The color of grass is ___.",
+        "options": [
+            "Blue",
+            "Green",
+            "White",
+            "Black"
+        ],
+        "correctAnswer": "Green"
+    },
+    {
+        "id": "c19",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "medium",
+        "content": "Look at ___ bird in the sky!",
+        "options": [
+            "this",
+            "that",
+            "these",
+            "those"
+        ],
+        "correctAnswer": "that"
+    },
+    {
+        "id": "c20",
+        "grade": 5,
+        "type": "choice",
+        "difficulty": "medium",
+        "content": "He runs ___ than his brother.",
+        "options": [
+            "fast",
+            "faster",
+            "fastest",
+            "more fast"
+        ],
+        "correctAnswer": "faster"
+    },
+    {
+        "id": "e1",
+        "grade": 5,
+        "type": "essay",
+        "difficulty": "easy",
+        "content": "Write a short paragraph about your best friend.",
+        "options": [],
+        "correctAnswer": ""
+    },
+    {
+        "id": "e2",
+        "grade": 5,
+        "type": "essay",
+        "difficulty": "medium",
+        "content": "Describe what you usually do on the weekends.",
+        "options": [],
+        "correctAnswer": ""
+    },
+    {
+        "id": "e3",
+        "grade": 5,
+        "type": "essay",
+        "difficulty": "hard",
+        "content": "Why is learning English important to you? Explain in 5 sentences.",
+        "options": [],
+        "correctAnswer": ""
+    },
+    {
+        "id": "e4",
+        "grade": 5,
+        "type": "essay",
+        "difficulty": "medium",
+        "content": "Tell me about your favorite animal and why you like it.",
+        "options": [],
+        "correctAnswer": ""
+    },
+    {
+        "id": "e5",
+        "grade": 5,
+        "type": "essay",
+        "difficulty": "hard",
+        "content": "Write a letter to your future self about your dreams.",
+        "options": [],
+        "correctAnswer": ""
+    }
+]

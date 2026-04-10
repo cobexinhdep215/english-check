@@ -1,0 +1,6 @@
+{
+  "/grammar/page": "app/grammar/page.js",
+  "/page": "app/page.js",
+  "/topics/page": "app/topics/page.js",
+  "/vocabulary/page": "app/vocabulary/page.js"
+}
